@@ -7,7 +7,7 @@ const PORTFOLIO = [
   {
     title: "MVP report to stakeholders",
     category: "Reports",
-    description: "MVP progress on registration and legal verification, reported to government stakeholders.",
+    description: "MVP progress on registration and legal verification, reported to government stakeholders. In English and Indonesian.",
     link: "mvp-report.html",
     figma: ""
   },

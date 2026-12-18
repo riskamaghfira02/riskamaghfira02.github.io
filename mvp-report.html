@@ -3,47 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>MVP progress report, Riska Maghfira</title>
+<title>MVP progress report | Laporan progres MVP, Riska Maghfira</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="doc.css">
 </head>
 <body>
-<header class="bar"><a class="brand" href="index.html#portfolio">Back to portfolio</a></header>
+<header class="bar">
+  <a class="brand" href="index.html#portfolio"><span lang="en">Back to portfolio</span><span lang="id" hidden>Kembali ke portofolio</span></a>
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="id" aria-pressed="false">Indonesia</button></div>
+</header>
 <main class="doc">
+<div lang="en">
 <h1>MVP progress report: government application</h1>
 <p>Reporting period: month 2 of a 3-month pilot. Prepared by: Riska Maghfira. Audience: Government.</p>
 <p class="note"><strong>Illustrative sample.</strong> The original report is confidential, so the figures and wording here are examples written for portfolio purposes. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</p>
-
 <h2>Summary</h2>
 <p>The registration flow and email confirmation are finished and tested. Legal document upload is in testing, and verification and approval is in development. No open defect blocks the pilot launch. The team needs a decision on the list of required legal documents so development can finish on schedule.</p>
 <p>Overall status: <strong>On track</strong></p>
-
 <h2>Flow of the scope</h2>
 <ol class="steps"><li>Register</li><li>Confirm email</li><li>Upload documents</li><li>Verify and approve</li><li>Track status</li></ol>
-
 <h2>Scope and progress</h2>
 <div class="scroll"><table><tr><th>Process flow</th><th>Status</th><th>Progress</th><th>Notes</th></tr><tr><td>Partner or customer registration</td><td>Done</td><td>100%</td><td>Tested, no open defects</td></tr><tr><td>Email confirmation</td><td>Done</td><td>100%</td><td>Tested, no open defects</td></tr><tr><td>Legal document upload</td><td>In testing</td><td>85%</td><td>Two defects open, both minor</td></tr><tr><td>Verification and approval</td><td>In development</td><td>60%</td><td>Waiting for the document list decision</td></tr><tr><td>Status tracking and revision</td><td>Not started</td><td>0%</td><td>Planned for the next period</td></tr></table></div>
-
 <h2>Testing results</h2>
 <div class="scroll"><table><tr><th>Test cases</th><th>Passed</th><th>Failed</th><th>Not run</th></tr><tr><td>12</td><td>9</td><td>2</td><td>1</td></tr></table></div>
 <p>Open defects: 2, and none block release. Both concern file upload messages and are scheduled for the next sprint.</p>
-
 <h2>Screens in this scope</h2>
 <ul><li>Registration form</li><li>Email confirmation</li><li>Legal document upload</li><li>Verification result and revision request</li></ul>
 <p class="note">Screens are shared separately in the Figma portfolio, using dummy data.</p>
-
 <h2>Risks and blockers</h2>
 <div class="scroll"><table><tr><th>Risk</th><th>Impact</th><th>Mitigation</th><th>Owner</th></tr><tr><td>The list of required legal documents is not final</td><td>High</td><td>Ask the stakeholder to confirm the list by week 6</td><td>Project manager</td></tr><tr><td>Uploaded files vary in quality and format</td><td>Medium</td><td>Set clear file rules and show them on the upload screen</td><td>QA and design</td></tr><tr><td>Verification takes longer than planned</td><td>Medium</td><td>Test the review steps with sample cases before the pilot</td><td>QA</td></tr></table></div>
-
 <h2>Decisions needed</h2>
-<ol>
-<li>Confirm the final list of required legal documents by week 6, so development of verification can finish by week 8.</li>
-<li>Name the stakeholder contact who approves the verification rules.</li>
-</ol>
-
+<ol><li>Confirm the final list of required legal documents by week 6, so development of verification can finish by week 8.</li><li>Name the stakeholder contact who approves the verification rules.</li></ol>
 <h2>Next steps</h2>
 <div class="scroll"><table><tr><th>Action</th><th>Owner</th><th>Target</th></tr><tr><td>Fix the two open upload defects</td><td>Development</td><td>Week 7</td></tr><tr><td>Finish verification and approval</td><td>Development</td><td>Week 8</td></tr><tr><td>Run SIT and UAT on the full scope</td><td>QA and stakeholder</td><td>Weeks 8 to 10</td></tr><tr><td>Prepare the pilot launch</td><td>Project manager</td><td>Week 11</td></tr></table></div>
+</div>
+<div lang="id" hidden>
+<h1>Laporan progres MVP: aplikasi pemerintah</h1>
+<p>Periode laporan: bulan ke-2 dari pilot 3 bulan. Disusun oleh: Riska Maghfira. Audiens: Pemerintah.</p>
+<p class="note"><strong>Contoh ilustrasi.</strong> Laporan asli bersifat rahasia, sehingga angka dan redaksi di sini adalah contoh yang ditulis untuk keperluan portofolio. Cakupan yang ditampilkan: pendaftaran dan verifikasi legalitas calon mitra dan nasabah. Fitur inti tidak disertakan.</p>
+<h2>Ringkasan</h2>
+<p>Alur pendaftaran dan konfirmasi email sudah selesai dan diuji. Unggah dokumen legalitas sedang diuji, sedangkan verifikasi dan persetujuan sedang dikembangkan. Tidak ada defect terbuka yang menghambat peluncuran pilot. Tim membutuhkan keputusan mengenai daftar dokumen legalitas yang wajib agar pengembangan selesai sesuai jadwal.</p>
+<p>Status keseluruhan: <strong>Sesuai jadwal</strong></p>
+<h2>Alur dalam cakupan</h2>
+<ol class="steps"><li>Daftar</li><li>Konfirmasi email</li><li>Unggah dokumen</li><li>Verifikasi dan setujui</li><li>Lacak status</li></ol>
+<h2>Cakupan dan progres</h2>
+<div class="scroll"><table><tr><th>Alur proses</th><th>Status</th><th>Progres</th><th>Catatan</th></tr><tr><td>Pendaftaran mitra atau nasabah</td><td>Selesai</td><td>100%</td><td>Sudah diuji, tidak ada defect terbuka</td></tr><tr><td>Konfirmasi email</td><td>Selesai</td><td>100%</td><td>Sudah diuji, tidak ada defect terbuka</td></tr><tr><td>Unggah dokumen legalitas</td><td>Dalam pengujian</td><td>85%</td><td>Dua defect terbuka, keduanya minor</td></tr><tr><td>Verifikasi dan persetujuan</td><td>Dalam pengembangan</td><td>60%</td><td>Menunggu keputusan daftar dokumen</td></tr><tr><td>Pelacakan status dan revisi</td><td>Belum dimulai</td><td>0%</td><td>Direncanakan pada periode berikutnya</td></tr></table></div>
+<h2>Hasil pengujian</h2>
+<div class="scroll"><table><tr><th>Test case</th><th>Lulus</th><th>Gagal</th><th>Belum dijalankan</th></tr><tr><td>12</td><td>9</td><td>2</td><td>1</td></tr></table></div>
+<p>Defect terbuka: 2, dan tidak ada yang menghambat rilis. Keduanya terkait pesan pada unggah file dan dijadwalkan pada sprint berikutnya.</p>
+<h2>Layar dalam cakupan</h2>
+<ul><li>Formulir pendaftaran</li><li>Konfirmasi email</li><li>Unggah dokumen legalitas</li><li>Hasil verifikasi dan permintaan revisi</li></ul>
+<p class="note">Layar dibagikan terpisah di portofolio Figma, dengan data dummy.</p>
+<h2>Risiko dan kendala</h2>
+<div class="scroll"><table><tr><th>Risiko</th><th>Dampak</th><th>Mitigasi</th><th>Penanggung jawab</th></tr><tr><td>Daftar dokumen legalitas yang wajib belum final</td><td>Tinggi</td><td>Meminta pemangku kepentingan mengonfirmasi daftar paling lambat minggu ke-6</td><td>Project manager</td></tr><tr><td>File yang diunggah beragam kualitas dan formatnya</td><td>Sedang</td><td>Menetapkan aturan file yang jelas dan menampilkannya di layar unggah</td><td>QA dan desain</td></tr><tr><td>Verifikasi memakan waktu lebih lama dari rencana</td><td>Sedang</td><td>Menguji langkah peninjauan dengan kasus contoh sebelum pilot</td><td>QA</td></tr></table></div>
+<h2>Keputusan yang dibutuhkan</h2>
+<ol><li>Konfirmasi daftar final dokumen legalitas yang wajib paling lambat minggu ke-6, agar pengembangan verifikasi selesai pada minggu ke-8.</li><li>Tunjuk kontak pemangku kepentingan yang menyetujui aturan verifikasi.</li></ol>
+<h2>Langkah berikutnya</h2>
+<div class="scroll"><table><tr><th>Tindakan</th><th>Penanggung jawab</th><th>Target</th></tr><tr><td>Perbaiki dua defect unggah</td><td>Developer</td><td>Minggu 7</td></tr><tr><td>Selesaikan verifikasi dan persetujuan</td><td>Developer</td><td>Minggu 8</td></tr><tr><td>Jalankan SIT dan UAT pada seluruh cakupan</td><td>QA dan pemangku kepentingan</td><td>Minggu 8 sampai 10</td></tr><tr><td>Siapkan peluncuran pilot</td><td>Project manager</td><td>Minggu 11</td></tr></table></div>
+</div>
 </main>
+<script>
+(function () {
+  var buttons = document.querySelectorAll(".langs button");
+  function setLang(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll("[lang=en],[lang=id]").forEach(function (el) {
+      if (el !== document.documentElement) el.hidden = el.getAttribute("lang") !== lang;
+    });
+    buttons.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === lang); });
+    try { localStorage.setItem("lang", lang); } catch (e) {}
+  }
+  buttons.forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
+  var wanted = new URLSearchParams(location.search).get("lang");
+  if (!wanted) { try { wanted = localStorage.getItem("lang"); } catch (e) {} }
+  if (wanted === "id") setLang("id");
+})();
+</script>
 </body>
 </html>

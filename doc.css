@@ -28,3 +28,4 @@ h2{break-after:avoid}
 @media print{.doc p:has(+pre),.doc p:has(+.scroll),.doc p:has(+p){break-after:avoid}pre{margin-bottom:.4rem}}
 @media print{.scroll{break-inside:avoid}}
 .steps{display:flex;flex-wrap:wrap;gap:.5rem;counter-reset:s;padding:0!important;list-style:none!important}.steps li{counter-increment:s;background:var(--surface);border:2px solid var(--ink);border-radius:10px;padding:.5rem .9rem;font-weight:500}.steps li::before{content:counter(s) ". ";color:var(--accent);font-weight:700}
+.langs{display:flex;gap:.4rem}.langs button{font:500 .9rem 'IBM Plex Sans',sans-serif;padding:.3rem .9rem;border:1.5px solid var(--ink);border-radius:99px;background:transparent;color:var(--ink);cursor:pointer}.langs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}@media print{.langs{display:none}}
