@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pilot project timeline, Riska Maghfira</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="doc.css">
+</head>
+<body>
+<header class="bar"><a class="brand" href="index.html#portfolio">Back to portfolio</a></header>
+<main class="doc">
+<h1>Pilot project timeline: government project</h1>
+<p>Duration: 3 months. Prepared by: Riska Maghfira. Stakeholder: Government.</p>
+<p class="note">Sample structure with illustrative activities. Project details are anonymised. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</p>
+
+<h2>Timeline</h2>
+<div class="scroll"><table class="gantt" id="gantt"></table></div>
+
+<h2>Milestones</h2>
+<div class="scroll"><table>
+<tr><th>Milestone</th><th>Target week</th><th>Done when</th></tr>
+<tr><td>Requirements signed off</td><td>Week 2</td><td><mark>[criteria]</mark></td></tr>
+<tr><td>MVP ready for testing</td><td>Week 8</td><td><mark>[criteria]</mark></td></tr>
+<tr><td>Pilot launch</td><td>Week 11</td><td><mark>[criteria]</mark></td></tr>
+</table></div>
+
+<h2>How I monitored it</h2>
+<p><mark>[How often you checked progress, which tool you used, and how you handled one delay.]</mark></p>
+</main>
+<script>
+// EDIT DI SINI: [aktivitas, minggu mulai, minggu selesai]
+const WEEKS = 12;
+const TASKS = [
+  ["Requirement gathering", 1, 2],
+  ["Registration and verification flow mapping", 2, 3],
+  ["Screen design in Figma", 3, 5],
+  ["Development of registration and verification", 4, 8],
+  ["Testing (SIT and UAT)", 8, 10],
+  ["Pilot launch", 11, 11],
+  ["Evaluation and report", 12, 12]
+];
+const table = document.getElementById("gantt");
+const head = table.insertRow();
+["Activity", ...Array.from({length: WEEKS}, (_, i) => "W" + (i + 1))].forEach(text => {
+  const th = document.createElement("th");
+  th.textContent = text;
+  head.append(th);
+});
+TASKS.forEach(([name, start, end]) => {
+  const row = table.insertRow();
+  row.insertCell().textContent = name;
+  for (let w = 1; w <= WEEKS; w++) {
+    const cell = row.insertCell();
+    if (w >= start && w <= end) {
+      cell.className = "on";
+      cell.setAttribute("aria-label", "Scheduled");
+    }
+  }
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+.doc{max-width:50rem;margin:0 auto;padding:3rem 1.5rem 5rem}
+.doc h1{font-size:2.3rem;margin-bottom:.75rem}
+.doc h2{font-size:1.5rem;margin:2.5rem 0 .75rem;padding-top:1.5rem;border-top:1px solid var(--line)}
+.doc p{margin:.6rem 0}
+.doc ul,.doc ol{padding-left:1.25rem;list-style:revert}
+.note{color:var(--muted)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--surface);margin:.75rem 0;font-size:.95rem}
+th,td{text-align:left;padding:.55rem .75rem;border:1px solid var(--line)}
+pre,code{font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.88rem}
+pre{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem;overflow-x:auto}
+.method{font-weight:600;color:var(--pass);background:var(--pass-bg);padding:.1rem .5rem;border-radius:4px}
+mark{background:#ffe58a;color:#18213d;padding:0 .15rem}
+@media print{.bar{display:none}}
+.gantt th,.gantt td{padding:.45rem .3rem;font-size:.8rem}
+.gantt td:first-child{min-width:11rem}
+.gantt td.on{background:var(--accent);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@media print{
+body{background:#fff;font-size:10.5pt}
+.doc{max-width:none;padding:0}
+.pdf{display:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere}
+tr,pre{break-inside:avoid}
+h2{break-after:avoid}
+.doc h2+p,.doc h2+p+p{break-after:avoid}
+.method{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+@media print{.doc p:has(+pre),.doc p:has(+.scroll),.doc p:has(+p){break-after:avoid}pre{margin-bottom:.4rem}}
+@media print{.scroll{break-inside:avoid}}
