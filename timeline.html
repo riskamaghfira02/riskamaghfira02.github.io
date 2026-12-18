@@ -3,62 +3,70 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pilot project timeline, Riska Maghfira</title>
+<title>Pilot project timeline | Timeline proyek pilot, Riska Maghfira</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 <link rel="stylesheet" href="doc.css">
 </head>
 <body>
-<header class="bar"><a class="brand" href="index.html#portfolio">Back to portfolio</a></header>
+<header class="bar">
+  <a class="brand" href="index.html#portfolio"><span lang="en">Back to portfolio</span><span lang="id" hidden>Kembali ke portofolio</span></a>
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="id" aria-pressed="false">ID</button></div>
+</header>
 <main class="doc">
-<h1>Pilot project timeline: government project</h1>
-<p>Duration: 3 months. Prepared by: Riska Maghfira. Stakeholder: Government.</p>
-<p class="note">Sample structure with illustrative activities. Project details are anonymised. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</p>
+<h1><span lang="en">Pilot project timeline: government project</span><span lang="id" hidden>Timeline proyek pilot: proyek pemerintah</span></h1>
+<p><span lang="en">Duration: 3 months. Prepared by: Riska Maghfira. Stakeholder: Government.</span><span lang="id" hidden>Durasi: 3 bulan. Disusun oleh: Riska Maghfira. Pemangku kepentingan: Pemerintah.</span></p>
+<p class="note"><strong><span lang="en">Illustrative sample.</span><span lang="id" hidden>Contoh ilustrasi.</span></strong> <span lang="en">Activities and weeks are examples written for portfolio purposes. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</span><span lang="id" hidden>Aktivitas dan minggu di sini adalah contoh yang ditulis untuk keperluan portofolio. Cakupan yang ditampilkan: pendaftaran dan verifikasi legalitas calon mitra dan nasabah. Fitur inti tidak disertakan.</span></p>
 
 <h2>Timeline</h2>
 <div class="scroll"><table class="gantt" id="gantt"></table></div>
 
-<h2>Milestones</h2>
-<div class="scroll"><table>
-<tr><th>Milestone</th><th>Target week</th><th>Done when</th></tr>
-<tr><td>Requirements signed off</td><td>Week 2</td><td><mark>[criteria]</mark></td></tr>
-<tr><td>MVP ready for testing</td><td>Week 8</td><td><mark>[criteria]</mark></td></tr>
-<tr><td>Pilot launch</td><td>Week 11</td><td><mark>[criteria]</mark></td></tr>
-</table></div>
+<h2>Milestone</h2>
+<div class="scroll"><table><tr><th><span lang="en">Milestone</span><span lang="id" hidden>Milestone</span></th><th><span lang="en">Target week</span><span lang="id" hidden>Target minggu</span></th><th><span lang="en">Done when</span><span lang="id" hidden>Selesai jika</span></th></tr><tr><td><span lang="en">Requirements signed off</span><span lang="id" hidden>Kebutuhan disetujui</span></td><td><span lang="en">Week 2</span><span lang="id" hidden>Minggu 2</span></td><td><span lang="en">Registration and verification requirements are agreed with the stakeholder</span><span lang="id" hidden>Kebutuhan pendaftaran dan verifikasi disepakati dengan pemangku kepentingan</span></td></tr><tr><td><span lang="en">MVP ready for testing</span><span lang="id" hidden>MVP siap diuji</span></td><td><span lang="en">Week 8</span><span lang="id" hidden>Minggu 8</span></td><td><span lang="en">Registration, upload and verification work end to end in the test environment</span><span lang="id" hidden>Alur pendaftaran, unggah, dan verifikasi berjalan dari awal sampai akhir di lingkungan pengujian</span></td></tr><tr><td><span lang="en">Pilot launch</span><span lang="id" hidden>Peluncuran pilot</span></td><td><span lang="en">Week 11</span><span lang="id" hidden>Minggu 11</span></td><td><span lang="en">SIT and UAT are passed and no defect blocks release</span><span lang="id" hidden>SIT dan UAT lulus dan tidak ada defect yang menghambat rilis</span></td></tr></table></div>
 
-<h2>How I monitored it</h2>
-<p><mark>[How often you checked progress, which tool you used, and how you handled one delay.]</mark></p>
+<h2><span lang="en">How progress was monitored</span><span lang="id" hidden>Cara memantau progres</span></h2>
+<p><span lang="en">Progress was reviewed against this timeline every week with the team, and the status was shared with the stakeholder in a short report. When a decision was late, the impact on the launch week was reported early, together with options to keep the schedule.</span><span lang="id" hidden>Progres ditinjau terhadap timeline ini setiap minggu bersama tim, dan statusnya dibagikan kepada pemangku kepentingan dalam laporan singkat. Ketika sebuah keputusan terlambat, dampaknya terhadap minggu peluncuran dilaporkan sejak awal, beserta pilihan untuk menjaga jadwal.</span></p>
 </main>
 <script>
-// EDIT DI SINI: [aktivitas, minggu mulai, minggu selesai]
+// EDIT DI SINI: [aktivitas Inggris, aktivitas Indonesia, minggu mulai, minggu selesai]
 const WEEKS = 12;
 const TASKS = [
-  ["Requirement gathering", 1, 2],
-  ["Registration and verification flow mapping", 2, 3],
-  ["Screen design in Figma", 3, 5],
-  ["Development of registration and verification", 4, 8],
-  ["Testing (SIT and UAT)", 8, 10],
-  ["Pilot launch", 11, 11],
-  ["Evaluation and report", 12, 12]
+  ["Requirement gathering", "Pengumpulan kebutuhan", 1, 2],
+  ["Registration and verification flow mapping", "Pemetaan alur pendaftaran dan verifikasi", 2, 3],
+  ["Screen design in Figma", "Desain layar di Figma", 3, 5],
+  ["Development of registration and verification", "Pengembangan pendaftaran dan verifikasi", 4, 8],
+  ["Testing (SIT and UAT)", "Pengujian (SIT dan UAT)", 8, 10],
+  ["Pilot launch", "Peluncuran pilot", 11, 11],
+  ["Evaluation and report", "Evaluasi dan laporan", 12, 12]
 ];
-const table = document.getElementById("gantt");
-const head = table.insertRow();
-["Activity", ...Array.from({length: WEEKS}, (_, i) => "W" + (i + 1))].forEach(text => {
-  const th = document.createElement("th");
-  th.textContent = text;
+function bi(parent, en, id) {
+  [["en", en], ["id", id]].forEach(function (p) {
+    var s = document.createElement("span");
+    s.lang = p[0];
+    s.textContent = p[1];
+    if (p[0] === "id") s.hidden = true;
+    parent.append(s);
+  });
+}
+var table = document.getElementById("gantt");
+var head = table.insertRow();
+var first = document.createElement("th");
+bi(first, "Activity", "Aktivitas");
+head.append(first);
+for (var w = 1; w <= WEEKS; w++) {
+  var th = document.createElement("th");
+  bi(th, "W" + w, "M" + w);
   head.append(th);
-});
-TASKS.forEach(([name, start, end]) => {
-  const row = table.insertRow();
-  row.insertCell().textContent = name;
-  for (let w = 1; w <= WEEKS; w++) {
-    const cell = row.insertCell();
-    if (w >= start && w <= end) {
-      cell.className = "on";
-      cell.setAttribute("aria-label", "Scheduled");
-    }
+}
+TASKS.forEach(function (t) {
+  var row = table.insertRow();
+  bi(row.insertCell(), t[0], t[1]);
+  for (var w = 1; w <= WEEKS; w++) {
+    var cell = row.insertCell();
+    if (w >= t[2] && w <= t[3]) { cell.className = "on"; cell.setAttribute("aria-label", "Scheduled"); }
   }
 });
 </script>
+<script src="lang.js"></script>
 </body>
 </html>

@@ -3,48 +3,70 @@ const filters = document.getElementById("filters");
 const viewer = document.getElementById("viewer");
 const frame = document.getElementById("viewer-frame");
 
-function el(tag, text, cls) {
+function el(tag, cls) {
   const node = document.createElement(tag);
-  if (text) node.textContent = text;
   if (cls) node.className = cls;
   return node;
 }
 
+// Membuat dua versi elemen (Inggris dan Indonesia). lang.js menampilkan salah satunya.
+function pair(tag, en, id, cls, setup) {
+  return [["en", en], ["id", id]].map(([lang, text]) => {
+    const node = el(tag, cls);
+    node.lang = lang;
+    if (lang === "id") node.hidden = true;
+    node.textContent = text;
+    if (setup) setup(node, lang);
+    return node;
+  });
+}
+
+function bilingual(parent, en, id) {
+  pair("span", en, id).forEach(n => parent.append(n));
+  return parent;
+}
+
 function card(item) {
-  const c = el("article", "", "card");
+  const c = el("article", "card");
   c.dataset.category = item.category;
-  c.append(el("p", item.category, "tag"), el("h3", item.title), el("p", item.description));
-  const foot = el("div", "", "card-foot");
+  const tag = el("p", "tag");
+  const h = el("h3");
+  const d = el("p");
+  c.append(bilingual(tag, item.category, item.category_id), bilingual(h, item.title, item.title_id), bilingual(d, item.description, item.description_id));
+  const foot = el("div", "card-foot");
   if (item.figma) {
-    const b = el("button", "Preview design", "btn");
-    b.onclick = () => {
-      document.getElementById("viewer-title").textContent = item.title;
-      frame.src = "https://www.figma.com/embed?embed_host=share&url=" + encodeURIComponent(item.figma);
-      viewer.showModal();
-    };
-    foot.append(b);
+    pair("button", "Preview design", "Lihat desain", "btn", node => {
+      node.onclick = () => {
+        document.getElementById("viewer-title").textContent = document.documentElement.lang === "id" ? item.title_id : item.title;
+        frame.src = "https://www.figma.com/embed?embed_host=share&url=" + encodeURIComponent(item.figma);
+        viewer.showModal();
+      };
+    }).forEach(n => foot.append(n));
   }
   if (item.link) {
-    const a = el("a", "Open", "btn");
-    a.href = item.link;
-    a.target = "_blank";
-    a.rel = "noopener";
-    foot.append(a);
+    pair("a", "Open", "Buka", "btn", (node, lang) => {
+      node.href = lang === "id" && item.link_id ? item.link_id : item.link;
+      if (/^https?:/.test(node.href) && node.origin !== location.origin) { node.target = "_blank"; node.rel = "noopener"; }
+    }).forEach(n => foot.append(n));
   }
-  if (!item.figma && !item.link) foot.append(el("span", "Coming soon", "soon"));
+  if (!item.figma && !item.link) pair("span", "Coming soon", "Segera hadir", "soon").forEach(n => foot.append(n));
   c.append(foot);
   return c;
 }
 
 PORTFOLIO.forEach(item => grid.append(card(item)));
 
-["All", ...new Set(PORTFOLIO.map(i => i.category))].forEach(name => {
-  const b = el("button", name);
-  b.setAttribute("aria-pressed", name === "All");
+const seen = new Map();
+PORTFOLIO.forEach(i => seen.set(i.category, i.category_id));
+[["All", "All", "Semua"], ...[...seen].map(([k, v]) => [k, k, v])].forEach(([key, en, id]) => {
+  const b = el("button");
+  b.type = "button";
+  bilingual(b, en, id);
+  b.setAttribute("aria-pressed", key === "All");
   b.onclick = () => {
     filters.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b));
     grid.querySelectorAll(".card").forEach(c => {
-      c.hidden = name !== "All" && c.dataset.category !== name;
+      c.hidden = key !== "All" && c.dataset.category !== key;
     });
   };
   filters.append(b);

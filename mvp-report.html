@@ -11,7 +11,7 @@
 <body>
 <header class="bar">
   <a class="brand" href="index.html#portfolio"><span lang="en">Back to portfolio</span><span lang="id" hidden>Kembali ke portofolio</span></a>
-  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">English</button><button type="button" data-lang="id" aria-pressed="false">Indonesia</button></div>
+  <div class="langs" role="group" aria-label="Language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="id" aria-pressed="false">ID</button></div>
 </header>
 <main class="doc">
 <div lang="en">
@@ -63,22 +63,6 @@
 <div class="scroll"><table><tr><th>Tindakan</th><th>Penanggung jawab</th><th>Target</th></tr><tr><td>Perbaiki dua defect unggah</td><td>Developer</td><td>Minggu 7</td></tr><tr><td>Selesaikan verifikasi dan persetujuan</td><td>Developer</td><td>Minggu 8</td></tr><tr><td>Jalankan SIT dan UAT pada seluruh cakupan</td><td>QA dan pemangku kepentingan</td><td>Minggu 8 sampai 10</td></tr><tr><td>Siapkan peluncuran pilot</td><td>Project manager</td><td>Minggu 11</td></tr></table></div>
 </div>
 </main>
-<script>
-(function () {
-  var buttons = document.querySelectorAll(".langs button");
-  function setLang(lang) {
-    document.documentElement.lang = lang;
-    document.querySelectorAll("[lang=en],[lang=id]").forEach(function (el) {
-      if (el !== document.documentElement) el.hidden = el.getAttribute("lang") !== lang;
-    });
-    buttons.forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.lang === lang); });
-    try { localStorage.setItem("lang", lang); } catch (e) {}
-  }
-  buttons.forEach(function (b) { b.addEventListener("click", function () { setLang(b.dataset.lang); }); });
-  var wanted = new URLSearchParams(location.search).get("lang");
-  if (!wanted) { try { wanted = localStorage.getItem("lang"); } catch (e) {} }
-  if (wanted === "id") setLang("id");
-})();
-</script>
+<script src="lang.js"></script>
 </body>
 </html>

@@ -24,3 +24,10 @@ minta izin dulu, dan hapus nama, angka, data pengguna, URL internal, serta krede
 
 ## PDF API doc
 Kartu API doc membuka `assets/api-doc.pdf`. Saat upload ke GitHub, pastikan folder `assets` ikut terupload. Kalau mengubah `api-doc.html`, cetak ulang ke PDF (Ctrl+P) dan timpa file tersebut.
+
+## Dua bahasa (English dan Indonesia)
+- Tombol EN | ID ada di setiap halaman. Pilihan bahasa diingat, dan bahasa awal mengikuti pengaturan browser. Paksa lewat alamat: `?lang=id` atau `?lang=en`.
+- Setiap teks ditulis dua kali: `<span lang="en">...</span><span lang="id" hidden>...</span>`. Jika mengubah isi, ubah **keduanya**.
+- Kartu portofolio: isi `title`, `title_id`, `description`, `description_id`, `category`, `category_id` di `portfolio.js`. Untuk file yang berbeda per bahasa, isi `link` dan `link_id`.
+- Timeline: tiap baris `TASKS` berisi nama Inggris, nama Indonesia, minggu mulai, minggu selesai.
+- API doc punya dua PDF: `assets/api-doc.pdf` (Inggris) dan `assets/api-doc-id.pdf` (Indonesia). Setelah mengubah `api-doc.html`, cetak ulang kedua PDF: buka `api-doc.html?lang=en`, Ctrl+P, Save as PDF, lalu ulangi dengan `?lang=id`.
