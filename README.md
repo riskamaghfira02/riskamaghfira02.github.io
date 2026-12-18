@@ -18,7 +18,7 @@ minta izin dulu, dan hapus nama, angka, data pengguna, URL internal, serta krede
 
 ## Template MVP report, API doc, dan timeline
 - Timeline: edit daftar `TASKS` di bagian bawah `timeline.html`.
-- Edit `mvp-report.html`. `api-doc.html` sudah lengkap dengan data dummy.
+- `mvp-report.html` sudah berisi contoh lengkap (angka ilustratif, ganti dengan milik Anda). `api-doc.html` sudah lengkap dengan data dummy.
 - Ganti semua teks di dalam `<mark>[...]</mark>`, lalu hapus tag `<mark>` dan `</mark>`.
 - Perlu PDF: buka halamannya, Ctrl+P, pilih "Save as PDF".
 

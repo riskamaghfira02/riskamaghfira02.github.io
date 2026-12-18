@@ -11,48 +11,39 @@
 <body>
 <header class="bar"><a class="brand" href="index.html#portfolio">Back to portfolio</a></header>
 <main class="doc">
-
 <h1>MVP progress report: government application</h1>
-<p>Period: <mark>[start date]</mark> to <mark>[end date]</mark>. Prepared by: Riska Maghfira. Audience: Government.</p>
-<p class="note">Sample structure. Project details are anonymised. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</p>
+<p>Reporting period: month 2 of a 3-month pilot. Prepared by: Riska Maghfira. Audience: Government.</p>
+<p class="note"><strong>Illustrative sample.</strong> The original report is confidential, so the figures and wording here are examples written for portfolio purposes. Scope shown: registration and legal verification of prospective partners and customers. Core features are not included.</p>
 
 <h2>Summary</h2>
-<p><mark>[Two or three sentences: overall status, the most important achievement, and what you need from stakeholders.]</mark></p>
-<p>Overall status: <strong><mark>[On track / At risk / Delayed]</mark></strong></p>
+<p>The registration flow and email confirmation are finished and tested. Legal document upload is in testing, and verification and approval is in development. No open defect blocks the pilot launch. The team needs a decision on the list of required legal documents so development can finish on schedule.</p>
+<p>Overall status: <strong>On track</strong></p>
+
+<h2>Flow of the scope</h2>
+<ol class="steps"><li>Register</li><li>Confirm email</li><li>Upload documents</li><li>Verify and approve</li><li>Track status</li></ol>
 
 <h2>Scope and progress</h2>
-<div class="scroll"><table>
-<tr><th>Feature or process flow</th><th>Status</th><th>Progress</th><th>Notes</th></tr>
-<tr><td><mark>[Partner or customer registration]</mark></td><td><mark>[Done]</mark></td><td><mark>[100%]</mark></td><td><mark>[Note]</mark></td></tr>
-<tr><td><mark>[Legal document upload]</mark></td><td><mark>[In progress]</mark></td><td><mark>[60%]</mark></td><td><mark>[Note]</mark></td></tr>
-<tr><td><mark>[Verification and approval]</mark></td><td><mark>[Not started]</mark></td><td><mark>[0%]</mark></td><td><mark>[Note]</mark></td></tr>
-</table></div>
+<div class="scroll"><table><tr><th>Process flow</th><th>Status</th><th>Progress</th><th>Notes</th></tr><tr><td>Partner or customer registration</td><td>Done</td><td>100%</td><td>Tested, no open defects</td></tr><tr><td>Email confirmation</td><td>Done</td><td>100%</td><td>Tested, no open defects</td></tr><tr><td>Legal document upload</td><td>In testing</td><td>85%</td><td>Two defects open, both minor</td></tr><tr><td>Verification and approval</td><td>In development</td><td>60%</td><td>Waiting for the document list decision</td></tr><tr><td>Status tracking and revision</td><td>Not started</td><td>0%</td><td>Planned for the next period</td></tr></table></div>
 
 <h2>Testing results</h2>
-<div class="scroll"><table>
-<tr><th>Test cases</th><th>Passed</th><th>Failed</th><th>Not run</th></tr>
-<tr><td><mark>[total]</mark></td><td><mark>[number]</mark></td><td><mark>[number]</mark></td><td><mark>[number]</mark></td></tr>
-</table></div>
-<p>Open defects: <mark>[number]</mark>, of which <mark>[number]</mark> block release.</p>
+<div class="scroll"><table><tr><th>Test cases</th><th>Passed</th><th>Failed</th><th>Not run</th></tr><tr><td>12</td><td>9</td><td>2</td><td>1</td></tr></table></div>
+<p>Open defects: 2, and none block release. Both concern file upload messages and are scheduled for the next sprint.</p>
 
-<h2>Screens</h2>
-<p><mark>[Add screenshots with dummy data. Upload to assets and replace this line with an img tag.]</mark></p>
+<h2>Screens in this scope</h2>
+<ul><li>Registration form</li><li>Email confirmation</li><li>Legal document upload</li><li>Verification result and revision request</li></ul>
+<p class="note">Screens are shared separately in the Figma portfolio, using dummy data.</p>
 
 <h2>Risks and blockers</h2>
-<div class="scroll"><table>
-<tr><th>Risk</th><th>Impact</th><th>Mitigation</th><th>Owner</th></tr>
-<tr><td><mark>[Risk]</mark></td><td><mark>[High / Medium / Low]</mark></td><td><mark>[Action]</mark></td><td><mark>[Role]</mark></td></tr>
-</table></div>
+<div class="scroll"><table><tr><th>Risk</th><th>Impact</th><th>Mitigation</th><th>Owner</th></tr><tr><td>The list of required legal documents is not final</td><td>High</td><td>Ask the stakeholder to confirm the list by week 6</td><td>Project manager</td></tr><tr><td>Uploaded files vary in quality and format</td><td>Medium</td><td>Set clear file rules and show them on the upload screen</td><td>QA and design</td></tr><tr><td>Verification takes longer than planned</td><td>Medium</td><td>Test the review steps with sample cases before the pilot</td><td>QA</td></tr></table></div>
 
 <h2>Decisions needed</h2>
-<ol><li><mark>[Decision, options, and the date you need it by]</mark></li></ol>
+<ol>
+<li>Confirm the final list of required legal documents by week 6, so development of verification can finish by week 8.</li>
+<li>Name the stakeholder contact who approves the verification rules.</li>
+</ol>
 
 <h2>Next steps</h2>
-<div class="scroll"><table>
-<tr><th>Action</th><th>Owner</th><th>Target date</th></tr>
-<tr><td><mark>[Action]</mark></td><td><mark>[Role]</mark></td><td><mark>[Date]</mark></td></tr>
-</table></div>
-
+<div class="scroll"><table><tr><th>Action</th><th>Owner</th><th>Target</th></tr><tr><td>Fix the two open upload defects</td><td>Development</td><td>Week 7</td></tr><tr><td>Finish verification and approval</td><td>Development</td><td>Week 8</td></tr><tr><td>Run SIT and UAT on the full scope</td><td>QA and stakeholder</td><td>Weeks 8 to 10</td></tr><tr><td>Prepare the pilot launch</td><td>Project manager</td><td>Week 11</td></tr></table></div>
 </main>
 </body>
 </html>
